@@ -100,6 +100,11 @@ void quickSort3Way(int* arr, int start, int end) {
     quickSort3Way(arr, greaterThan, end);
 }
 
+/*
+    * there is a better way to pick a pivot element
+    * instead of picking a random element better to pick some sort of a median element
+*/
+
 int main() {
     int arr[] = {64, 34, 25, 12, 22, 11, 90, 75, 66, 67, 68};
     int size = sizeof(arr) / sizeof(arr[0]);
